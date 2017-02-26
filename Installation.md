@@ -9,4 +9,4 @@ $ npm init
 $ npm install discord-spoiler-bot --save
 ```
 
-You're done with installation! Move on to Usage.
+You're done with installation! Move on to [Usage](https://github.com/TimboKZ/discord-spoiler-bot/wiki/Usage) section.
