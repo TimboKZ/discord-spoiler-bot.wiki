@@ -1,6 +1,6 @@
 # Using Discord Spoiler Bot
 
-This section will talk about basic usage of the bot and how you can configure some advanced features. For more information, see Configuration.
+This section will talk about basic usage of the bot and how you can configure some advanced features. For more information, see [Configuration](https://github.com/TimboKZ/discord-spoiler-bot/wiki/Configuration).
 
 ## Basic Usage
 
