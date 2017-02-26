@@ -12,7 +12,7 @@ Discord Spoiler Bot replaces messages containing spoilers with GIFs that reveal 
 
 # Quick start
 
-If you know what you're doing, you can jump right in straight away. First, make sure you have [all prerequisites for `node-canvas` installed](https://github.com/Automattic/node-canvas#installation). Then add Discord Spoiler Bot to your npm project:
+If you know what you're doing, you can jump right in. First, make sure you have [all prerequisites for `node-canvas` installed](https://github.com/Automattic/node-canvas#installation). Then add Discord Spoiler Bot to your npm project:
 
 ```shell
 $ npm install discord-spoiler-bot --save
