@@ -70,6 +70,7 @@ If you want to allow users with certain Roles attached to them, add `markRoleIds
 
 You can also specify users that can mark spoilers by placing user IDs in `markUserIds`. If both `markRoleIds` and `markUserIds`, spoiler bot allows user to mark spoilers as long as they satisfy **any** of these conditions.
 
+```javascript
 let config = {
     token: 'you_secret_token_here',
     // Bot will listen to all channels BUT the ones below
@@ -78,6 +79,22 @@ let config = {
         '241512070854606848'
     ],
 };
+```
+
+## Specifying maximum amount of lines
+
+By default, if the spoiler content is taking up more than 6 lines, it's trimmed to 6 lines an an ellipsis is inserted at the end of last string. You can increase (or decrease) this limit by setting `maxLines` to an integer greater than zero. Below I set it to 20, which will result in a very long, hardly readable GIF.
+
+```javascript
+let config = {
+    token: 'you_secret_token_here',
+    maxLines: 20,
+};
+```
+
+## Custom spoiler message format
+
+> This feature is already working and I will try to complete this section as soon as possible.
 
 ## Using external bot instance
 
