@@ -55,6 +55,30 @@ let config = {
 
 Note: You cannot specify both `exclude` and `include` at the same time.
 
+## Specifying who can mark other messages as spoilers
+
+When spoiler bot is enabled, you can mark someone else's messages are spoilers using `<message-id>:spoils:<topic>` format. To allow everyone to mark someone else's messages are spoilers, set `markAllowAll` to true:
+
+```javascript
+let config = {
+    token: 'you_secret_token_here',
+    markAllowAllow: true,
+};
+```
+
+If you want to allow users with certain Roles attached to them, add `markRoleIds` to your config. This should be an array of strings where each string represents the ID of a role user should have. To find out the role ID, go to server settings, and for role you're interested in check `Allow anyone to @mention this role`. Then, in chat, type `\@<role-name>` (e.g. if your name is called `Moderator` type `\@Moderator`). This will give you a string looking something like this: `<@&285235614805262339>`. The integer part is the role ID that you want.
+
+You can also specify users that can mark spoilers by placing user IDs in `markUserIds`. If both `markRoleIds` and `markUserIds`, spoiler bot allows user to mark spoilers as long as they satisfy **any** of these conditions.
+
+let config = {
+    token: 'you_secret_token_here',
+    // Bot will listen to all channels BUT the ones below
+    exclude: [
+        '241271400869003265',
+        '241512070854606848'
+    ],
+};
+
 ## Using external bot instance
 
 If you follow the basic usage instructions above, spoiler bot will create a new `Client` instance from [discord.js](https://discord.js.org/) library. If you already have an instance of `Client` from discord.js or [discord.io](https://github.com/izy521/discord.io) libraries running and want to avoid duplicating the bot, you can pass the existing instance as `client` in the config object.
