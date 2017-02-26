@@ -49,4 +49,4 @@ And you're done! Write messages of format `<topic>:spoiler:<content>` to mark yo
 FMA:spoiler:Elric brothers are alchemists!
 ```
 
-To mark someone else's messages, use `<message-id>:spoils:<topic>`, but you will have to configure permissions first. See Configuration section.
+To mark someone else's messages, use `<message-id>:spoils:<topic>`, but you will have to configure permissions first. See [Configuration](https://github.com/TimboKZ/discord-spoiler-bot/wiki/Configuration) section.
