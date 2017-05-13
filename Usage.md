@@ -73,8 +73,13 @@ You can also specify users that can mark spoilers by placing user IDs in `markUs
 ```javascript
 let config = {
     token: 'you_secret_token_here',
-    // Bot will listen to all channels BUT the ones below
-    exclude: [
+    // Bot will allow users with the following roles to mark spoilers
+    markRoleIds: [
+        '241271400869003265',
+        '241512070854606848'
+    ],
+    // Bot will allow users with the following IDs to mark spoilers
+    markUserIds: [
         '241271400869003265',
         '241512070854606848'
     ],
