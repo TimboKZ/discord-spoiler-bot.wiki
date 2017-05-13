@@ -62,7 +62,7 @@ When spoiler bot is enabled, you can mark someone else's messages are spoilers u
 ```javascript
 let config = {
     token: 'you_secret_token_here',
-    markAllowAllow: true,
+    markAllowAll: true,
 };
 ```
 
