@@ -101,6 +101,31 @@ let config = {
 
 > This feature is already working and I will try to complete this section as soon as possible.
 
+## Custom spoiler GIF appearance
+
+You can customise the appearance of spoiler GIFs by adding a `gif` property to your config. For example, the following config will reproduce the default GIF appearance:
+
+```javascript
+let config = {
+    token: 'secret_token_here',
+    gif: {
+        margin: 10,
+        width: 400,
+        lineHeight: 40,
+        placeholderText: '( Hover to reveal spoiler )',
+        fontSize: '13px',
+        colours: {
+            background: '#3c3f44',
+            stroke: '#b2ac94',
+            text: '#c0ba9e',
+            placeholder: '#8c8775',
+        }
+    },
+};
+```
+
+If you leave out one of the GIF config properties the default will be used. I think I've picked the optimal values for margin, font size, width and line height so I'd recommend leaving them as-is.
+
 ## Using external bot instance
 
 If you follow the basic usage instructions above, spoiler bot will create a new `Client` instance from [discord.js](https://discord.js.org/) library. If you already have an instance of `Client` from discord.js or [discord.io](https://github.com/izy521/discord.io) libraries running and want to avoid duplicating the bot, you can pass the existing instance as `client` in the config object.
