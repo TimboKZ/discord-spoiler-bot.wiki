@@ -139,14 +139,14 @@ const Discord = require('discord.js');
 const SpoilerBot = require('discord-spoiler-bot');
 
 let client = new Discord.Client();
-client.login('your_token_here');
 
 let config = {
     client: client,
 };
 
 let bot = new SpoilerBot(config);
-bot.connect();
+client.login('your_token_here')
+    .then(() => bot.connect());
 ```
 
 Or for discord.io:
